@@ -1,0 +1,7 @@
+# Python >= 3.10 (tested with 3.12 on Ubuntu 24.04)
+numpy>=1.26
+opencv-python>=4.9        # any OpenCV build with V4L2 + Qt/GTK highgui (the ZED preview window); tested with opencv-contrib-python 5.1
+av>=12                    # PyAV/FFmpeg with libvpx (VP9 preview videos)
+matplotlib>=3.8
+# Not pip-installable (install separately, see README "Installation"):
+#   Wuji CLI `wuji`  (https://wuji.tech)  - glove discovery, `wuji sub` streaming, hand-model calibration

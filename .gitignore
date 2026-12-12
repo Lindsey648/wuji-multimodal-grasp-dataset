@@ -1,0 +1,22 @@
+# Recordings and exported datasets (several GB) - only examples/sample_dataset is versioned
+data/
+*.zip
+# Device / participant specific calibration
+calibration/zed/*.conf
+*.urdf
+# Python / environments
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.env
+.env.*
+# Editors, OS, temporary files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+*.log
+*.tmp
+STOP
+tmp/

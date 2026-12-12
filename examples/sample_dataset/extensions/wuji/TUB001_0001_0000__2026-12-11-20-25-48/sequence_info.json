@@ -1,0 +1,88 @@
+{
+  "seq_id": "TUB001_0001_0000",
+  "ts": "2026-12-11-20-25-48",
+  "info_str_pattern": "[seq_id]__[ts]__[sbj_flag]__[frame]__[cam_id]",
+  "trial": "tube_placement",
+  "accepted": true,
+  "object_id": "TUB001",
+  "object_name": "test tube",
+  "intent_id": "0001",
+  "intent": "use",
+  "secondary_object": {
+    "object_id": "RCK001",
+    "object_name": "test-tube rack"
+  },
+  "action": "place the test tube into the rack",
+  "subject_id": "0000",
+  "subject": "participant 0000 (right hand)",
+  "n_frames": 4,
+  "fps": 29.952,
+  "cameras": {
+    "zed_left": 0,
+    "zed_right": 1
+  },
+  "frame_ids": "camera frame index, identical for zed_left and zed_right (one side-by-side exposure)",
+  "recorded_host_start_us": 1797049548853714,
+  "stop_reason": "stop_file",
+  "skeleton_joint_names": [
+    "wrist",
+    "thumb_cmc",
+    "thumb_mcp",
+    "thumb_ip",
+    "thumb_tip",
+    "index_finger_mcp",
+    "index_finger_pip",
+    "index_finger_dip",
+    "index_finger_tip",
+    "middle_finger_mcp",
+    "middle_finger_pip",
+    "middle_finger_dip",
+    "middle_finger_tip",
+    "ring_finger_mcp",
+    "ring_finger_pip",
+    "ring_finger_dip",
+    "ring_finger_tip",
+    "pinky_mcp",
+    "pinky_pip",
+    "pinky_dip",
+    "pinky_tip"
+  ],
+  "skeleton_joint_order_note": "wrist, thumb(cmc,mcp,ip,tip), index/middle/ring/pinky(mcp,pip,dip,tip) = the 21-joint OakInk/OpenPose order",
+  "verification": {
+    "passed": true,
+    "failures": [],
+    "warnings": []
+  },
+  "sync_tolerance_ms": 10.0,
+  "counts": {
+    "corrupted_rgb": 0,
+    "missing_tactile": 0,
+    "missing_hand_joint_angles": 0,
+    "missing_hand_skeleton": 0,
+    "missing_tf": 0,
+    "missing_imu_raw_palm": 0
+  },
+  "unavailable": {
+    "image/anno/hand_j": "21x3 joints in CAMERA space need the glove->camera transform (hand-eye calibration); not measured. Joints are given in the glove wrist frame (extensions .../wuji_synced.npz skeleton_xyz).",
+    "image/anno/hand_v": "MANO vertices: no MANO fit.",
+    "image/anno/general_info": "needs MANO hand_pose/hand_shape/hand_tsl and object pose; not available.",
+    "image/anno/obj_transf": "object 6D pose (T_c_o): no object tracking / meshes.",
+    "image/obj/<object_id>.obj": "no object meshes scanned.",
+    "image/anno/split": "no train/test split defined.",
+    "MANO parameters": "not fitted; the calibrated Wuji URDF hand model is provided instead."
+  },
+  "exported_at": "2026-12-11 20:29:30",
+  "sample_subset": {
+    "of_n_frames": 1565,
+    "frames": [
+      205,
+      586,
+      966,
+      1347
+    ]
+  },
+  "glove": {
+    "model": "Wuji tactile glove (right)",
+    "hand_model": "participant-calibrated URDF (not included)"
+  }
+}
