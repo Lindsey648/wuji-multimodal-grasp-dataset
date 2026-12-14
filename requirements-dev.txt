@@ -1,0 +1,2 @@
+# Development / test dependencies (hardware-free)
+pytest>=8

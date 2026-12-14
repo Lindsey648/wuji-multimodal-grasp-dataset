@@ -38,6 +38,8 @@ Each trial follows one protocol: **two taps → the manipulation → two taps**.
 ```
 wuji-multimodal-grasp-dataset/
 ├── README.md                 this file
+├── CLAUDE.md                 guide for Claude Code sessions (setup, tests, rules)
+├── requirements.txt / requirements-dev.txt
 ├── requirements.txt          Python dependencies (+ the Wuji CLI, installed separately)
 ├── paths.py                  default data / calibration locations (overridable by environment variables)
 ├── capture/
@@ -65,7 +67,7 @@ wuji-multimodal-grasp-dataset/
 │   ├── sample_dataset/       4 sequences × 4 frames × 2 cameras (9 MB), same format as the full dataset
 │   └── load_sample.py
 ├── tests/test_core.py        hardware-free tests (synchronizer, tap detector, loader)
-└── docs/                     synchronization.md, troubleshooting.md, results.md, images/
+└── docs/                     synchronization.md, troubleshooting.md, results.md, ROADMAP.md, images/
 ```
 
 ## 2. Installation
@@ -249,6 +251,8 @@ A first `alcohol_lamp_open` take was stopped manually only 0.5 s after the closi
 *`verify/taps.png`: video motion in the auto-selected hand region vs tactile impact for each of the four taps.*
 
 ## 10. Current limitations
+
+Remaining tasks and their priorities are listed in [docs/ROADMAP.md](docs/ROADMAP.md).
 
 - **Unavailable OakInk annotations.**
   - **No MANO parameters** (`hand_pose`, `hand_shape`, `hand_tsl`, `anno/hand_v`, `general_info`): no MANO fit was done; the calibrated Wuji URDF hand model is provided instead.
